@@ -13,6 +13,8 @@
 - Pandas & NumPy
 - Matplotlib & Seaborn
 - Scikit-learn
+- Tensorflow
+- Pytorch
 - Machine Learning
 - Power BI
 - Streamlit
