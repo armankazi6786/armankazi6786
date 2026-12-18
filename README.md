@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**armankazi6786/armankazi6786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Arman Kazi 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | Data Scientist | AI/ML Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 BCA Science Graduate
+
+💻 Passionate about Data Science, AI and Machine Learning.
+
+### 🛠️ Technical Skills
+- Python
+- SQL
+- Pandas & NumPy
+- Matplotlib & Seaborn
+- Scikit-learn
+- Machine Learning
+- Power BI
+- Streamlit
+
+### 📂 Featured Projects
+- Banking Fraud Detection
+- Customer Churn Prediction
+- Netflix Data Analysis
+- Car Price Prediction
+- Interactive Data Visualization Dashboard
+
+### 🎯 Career Goal
+Looking for entry-level opportunities in
+Data Analytics, Data Science and AI/ML.
+
+### 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/arman-kazi-016b6b275
+- Email: armankazi6786@gmail.com
+
